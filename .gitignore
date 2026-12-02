@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Environment files (keep all .env.example templates tracked)
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+client/.env
+client/.env.*
+!client/.env.example
+
+# SQLite databases and WAL/SHM journal files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Local data and backup contents (keep directories via .gitkeep)
+server/data/*
+!server/data/.gitkeep
+!server/data/backups/
+server/data/backups/*
+!server/data/backups/.gitkeep
+
+# Build outputs and test coverage
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS & Editor files (allow shared VS Code settings if committed)
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
